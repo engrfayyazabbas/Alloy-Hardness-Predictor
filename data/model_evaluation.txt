@@ -1,0 +1,9 @@
+============================================================
+RANDOM FOREST REGRESSOR - MODEL EVALUATION METRICS
+============================================================
+Train Mean Absolute Error (MAE): 15.654 HV
+Train R-squared (R2) Score:      0.8289
+------------------------------------------------------------
+Test Mean Absolute Error (MAE):  29.320 HV
+Test R-squared (R2) Score:       0.6525
+============================================================
